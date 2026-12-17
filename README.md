@@ -85,7 +85,8 @@ git clone https://github.com/luffyking041105/detect_1.git && cd detect_1
 python -m venv .venv && .venv\Scripts\activate
 pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124   # CPU: drop --index-url
 pip install -r requirements.txt
-python download_weights.py   # VisDrone YOLO11m/s weights -> weights/
+# weights/visdrone_yolo11{m,s}.pt are included (AGPL-3.0, from Hugging Face dronefreak/*);
+# python download_weights.py fetches them again if needed
 # data/saigon_10fps.mp4 is included; python prepare_clip.py rebuilds it from YouTube
 python track.py              # -> outputs/tracked.mp4, tracks.txt (MOT), timing.json, dets.npz
 ```
