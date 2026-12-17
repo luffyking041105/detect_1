@@ -9,8 +9,8 @@ How to set up and rerun everything is at the end of this file.
 https://www.youtube.com/watch?v=HDu_TwoOM5I. 1280×720 at 25 FPS; I used 175–235 s,
 the steadiest minute of drone footage, and resampled it to 10 FPS (600 frames). It
 has crossing flows, bikes entering and leaving, tree shadows and power lines, and a
-red-light queue of 50+ bikes. Standard YouTube licence, so I'm giving the link
-rather than the file; `prepare_clip.py` rebuilds the exact clip (happy to send it too).
+red-light queue of 50+ bikes. The 10 FPS clip I used is in the repo at
+`data/saigon_10fps.mp4`; `prepare_clip.py` rebuilds it from the source if needed.
 
 **Assumptions.** *Small* means the longer box side is < 40 px. That covers every
 two-wheeler here (median 16 px, 95% under 20 px). *Moving* means ≥ 12 px net
@@ -86,7 +86,7 @@ python -m venv .venv && .venv\Scripts\activate
 pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124   # CPU: drop --index-url
 pip install -r requirements.txt
 python download_weights.py   # VisDrone YOLO11m/s weights -> weights/
-python prepare_clip.py       # YouTube source -> data/saigon_10fps.mp4 (1280x720, 10 FPS, 60 s)
+# data/saigon_10fps.mp4 is included; python prepare_clip.py rebuilds it from YouTube
 python track.py              # -> outputs/tracked.mp4, tracks.txt (MOT), timing.json, dets.npz
 ```
 
