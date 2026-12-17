@@ -1,0 +1,9 @@
+# install torch first, matching your CUDA version, e.g.
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+# (versions I ran with: torch 2.6.0+cu124, torchvision 0.21.0+cu124, Python 3.12.8)
+ultralytics==8.4.239
+opencv-python==5.1.0.95
+numpy==2.5.4
+scipy==1.18.1
+imageio-ffmpeg==0.8.2
+yt-dlp==2026.12.12

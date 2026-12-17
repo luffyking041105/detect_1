@@ -1,0 +1,16 @@
+{
+  "frames": 600,
+  "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "weights": "weights/visdrone_yolo11m.pt",
+  "imgsz": 1920,
+  "fp16": true,
+  "pipelined": true,
+  "ms_per_frame (stage time; stages overlap when pipelined)": {
+    "detect+cmc": 75.83578633333673,
+    "colour": 4.531607665849151,
+    "track": 9.123360667629942,
+    "draw_encode": 5.765367833082564
+  },
+  "end_to_end_fps (decode -> detect -> track -> draw -> encode, wall clock)": 13.171283577667905,
+  "moving_track_ids": 474
+}

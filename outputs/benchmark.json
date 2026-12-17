@@ -1,0 +1,54 @@
+{
+  "hardware": {
+    "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "torch": "2.6.0+cu124",
+    "frames": 200
+  },
+  "results": [
+    {
+      "model": "visdrone_yolo11m",
+      "imgsz": 1920,
+      "detect": 68.1,
+      "colour": 3.2,
+      "cmc": 11.5,
+      "track": 7.1,
+      "total ms": 89.9,
+      "FPS": 11.1,
+      "dets/frame": 124.8
+    },
+    {
+      "model": "visdrone_yolo11s",
+      "imgsz": 1920,
+      "detect": 34.6,
+      "colour": 2.2,
+      "cmc": 11.6,
+      "track": 4.7,
+      "total ms": 53.1,
+      "FPS": 18.8,
+      "dets/frame": 84.8
+    },
+    {
+      "model": "visdrone_yolo11m",
+      "imgsz": 1280,
+      "detect": 31.6,
+      "colour": 2.0,
+      "cmc": 11.7,
+      "track": 3.4,
+      "total ms": 48.7,
+      "FPS": 20.5,
+      "dets/frame": 82.2
+    },
+    {
+      "model": "visdrone_yolo11s",
+      "imgsz": 1280,
+      "detect": 16.4,
+      "colour": 1.4,
+      "cmc": 11.3,
+      "track": 2.0,
+      "total ms": 31.1,
+      "FPS": 32.2,
+      "dets/frame": 56.2
+    }
+  ]
+}

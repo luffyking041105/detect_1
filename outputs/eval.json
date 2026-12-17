@@ -1,0 +1,126 @@
+{
+  "data": {
+    "detections/frame (all, conf>=0.10)": 108.2,
+    "detections/frame (conf>=0.35)": 53.7,
+    "box max-side median (px)": 16.2,
+    "box max-side p90 (px)": 18.7,
+    "boxes under 40 px (%)": 100.0,
+    "boxes under 20 px (%)": 95.2,
+    "moving: displacement/frame median (px)": 3.5,
+    "moving: displacement/frame p90 (px)": 5.7,
+    "moving: displacement / own size, median": 0.22,
+    "moving: consecutive boxes with zero overlap (%)": 0.2
+  },
+  "variants": {
+    "full (default)": {
+      "moving IDs": 474,
+      "static suppressed": 9,
+      "median life (s)": 12.3,
+      "tracks >= 3 s (%)": 91.6,
+      "re-births": 5,
+      "swaps / 1k steps": 7.09,
+      "held >= 3 s": 16
+    },
+    "no camera-motion comp.": {
+      "moving IDs": 478,
+      "static suppressed": 8,
+      "median life (s)": 12.5,
+      "tracks >= 3 s (%)": 91.2,
+      "re-births": 3,
+      "swaps / 1k steps": 7.48,
+      "held >= 3 s": 15
+    },
+    "Mahalanobis, no log|S|": {
+      "moving IDs": 475,
+      "static suppressed": 11,
+      "median life (s)": 12.3,
+      "tracks >= 3 s (%)": 92.4,
+      "re-births": 5,
+      "swaps / 1k steps": 7.18,
+      "held >= 3 s": 15
+    },
+    "no low-conf pass": {
+      "moving IDs": 481,
+      "static suppressed": 80,
+      "median life (s)": 7.8,
+      "tracks >= 3 s (%)": 82.5,
+      "re-births": 12,
+      "swaps / 1k steps": 2.43,
+      "held >= 3 s": 12
+    },
+    "no colour term": {
+      "moving IDs": 469,
+      "static suppressed": 10,
+      "median life (s)": 12.2,
+      "tracks >= 3 s (%)": 91.9,
+      "re-births": 2,
+      "swaps / 1k steps": 7.85,
+      "held >= 3 s": 16
+    },
+    "hard colour gate (6 sigma)": {
+      "moving IDs": 486,
+      "static suppressed": 30,
+      "median life (s)": 11.7,
+      "tracks >= 3 s (%)": 89.3,
+      "re-births": 12,
+      "swaps / 1k steps": 6.6,
+      "held >= 3 s": 10
+    },
+    "IoU cost (SORT-style)": {
+      "moving IDs": 569,
+      "static suppressed": 55,
+      "median life (s)": 7.7,
+      "tracks >= 3 s (%)": 81.0,
+      "re-births": 18,
+      "swaps / 1k steps": 3.43,
+      "held >= 3 s": 7
+    },
+    "no sustained-motion check": {
+      "moving IDs": 474,
+      "static suppressed": 9,
+      "median life (s)": 12.3,
+      "tracks >= 3 s (%)": 91.6,
+      "re-births": 5,
+      "swaps / 1k steps": 7.09,
+      "held >= 3 s": 9
+    }
+  },
+  "stress": {
+    "10.0 FPS, NLL (ours)": {
+      "moving IDs": 474,
+      "median life (s)": 12.3,
+      "tracks >= 3 s (%)": 91.6,
+      "re-births": 5
+    },
+    "10.0 FPS, IoU": {
+      "moving IDs": 569,
+      "median life (s)": 7.7,
+      "tracks >= 3 s (%)": 81.0,
+      "re-births": 18
+    },
+    "5.0 FPS, NLL (ours)": {
+      "moving IDs": 421,
+      "median life (s)": 9.7,
+      "tracks >= 3 s (%)": 89.3,
+      "re-births": 4
+    },
+    "5.0 FPS, IoU": {
+      "moving IDs": 509,
+      "median life (s)": 7.3,
+      "tracks >= 3 s (%)": 78.2,
+      "re-births": 18
+    },
+    "3.3 FPS, NLL (ours)": {
+      "moving IDs": 376,
+      "median life (s)": 7.9,
+      "tracks >= 3 s (%)": 86.7,
+      "re-births": 2
+    },
+    "3.3 FPS, IoU": {
+      "moving IDs": 403,
+      "median life (s)": 7.0,
+      "tracks >= 3 s (%)": 76.7,
+      "re-births": 17
+    }
+  }
+}
