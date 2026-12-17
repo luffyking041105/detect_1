@@ -40,7 +40,7 @@ def main():
         if i % 30 == 0:
             frames.append(f)
 
-    coco = YOLO("yolo11s.pt")  # downloaded automatically by ultralytics
+    coco = YOLO("yolo11s.pt")  # COCO weights, included in the repo (ultralytics re-downloads if missing)
     vd_s = YOLO("weights/visdrone_yolo11s.pt")
     vd_m = YOLO("weights/visdrone_yolo11m.pt")
     setups = [

@@ -87,6 +87,7 @@ pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
 pip install -r requirements.txt
 # weights/visdrone_yolo11{m,s}.pt are included (AGPL-3.0, from Hugging Face dronefreak/*);
 # python download_weights.py fetches them again if needed
+# yolo11s.pt (COCO, AGPL-3.0, Ultralytics) is included for compare_detectors.py
 # data/saigon_10fps.mp4 is included; python prepare_clip.py rebuilds it from YouTube
 python track.py              # -> outputs/tracked.mp4, tracks.txt (MOT), timing.json, dets.npz
 ```
