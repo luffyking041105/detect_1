@@ -99,7 +99,7 @@ python track.py --sequential            # same output, no pipelining (old timing
 python track.py --device cpu --fp32     # CPU only: 0.9 FPS measured on the i5-13450HX
 python track.py --show-static           # also draw stationary bikes in grey (no ID)
 python track.py --video other.mp4       # any 720p 10 FPS clip
-python evaluate.py    # proxy metrics, ablations, frame-rate test (needs outputs/dets.npz)
+python evaluate.py    # proxy metrics, ablations, frame-rate test (uses the included outputs/dets.npz, no GPU needed)
 python audit.py       # filmstrips of 30 random tracks -> outputs/audit/
 python benchmark.py   # per-stage timing for 4 detector settings
 python compare_detectors.py   # COCO vs VisDrone, 1280 vs 1920 vs tiles
